@@ -5,8 +5,6 @@
 ## 程式執行網址
 **https://image-filter-toolbox.streamlit.app/**
 
-> 請將上面的網址換成你自己的 Streamlit App 網址
-
 ## 功能介紹
 
 本程式提供以下影像處理功能：
