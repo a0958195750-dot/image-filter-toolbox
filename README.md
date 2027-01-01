@@ -1,4 +1,4 @@
-# 影像濾鏡工具箱 (Image Filter Toolbox)
+# 影像濾鏡工具箱
 
 數位影像處理期末作業｜使用 Streamlit + OpenCV 實作的線上影像處理小程式。
 
